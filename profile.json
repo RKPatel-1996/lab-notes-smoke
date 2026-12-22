@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "displayName": "RKPatel-1996",
+  "role": "Free lancer",
+  "affiliation": "kshrooms laboratory",
+  "location": "Ahmedabad, Gujarat ",
+  "headline": "Author Profile",
+  "pageTitle": "About me..",
+  "mediaSubtitle": "....",
+  "bioParagraphs": [
+    "This is my first ever blog from current CMS ..."
+  ],
+  "avatarMode": "local",
+  "avatarUrl": "",
+  "avatarFile": "avatar.jpg",
+  "email": "rohitmicrobiologist@gmail.com",
+  "links": {
+    "github": "https://github.com/RKPatel-1996",
+    "scholar": "https://scholar.google.co.in/citations?user=kvgCFB4AAAAJ",
+    "researchGate": "https://www.researchgate.net/profile/Rohit-Patel-7",
+    "website": "",
+    "youtube": ""
+  },
+  "extraLinks": [],
+  "orcidId": "0000-0002-7077-4218",
+  "showOrcidWorks": true,
+  "education": [
+    {
+      "degree": "phd",
+      "institution": "Department of Microbiology and Biotechnology, Gujarat University ",
+      "period": "2026",
+      "note": "Thesis Submitted"
+    }
+  ],
+  "experience": [
+    {
+      "role": "SRF",
+      "institution": "Gujarat University",
+      "note": "AMR-human health care node"
+    }
+  ],
+  "skills": [
+    "Bioinformatics",
+    "Microbiology",
+    "Molecular Docking"
+  ]
+}

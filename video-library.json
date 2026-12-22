@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "sectionTitle": "Curated Vault",
+  "description": "",
+  "featuredVideo": {
+    "videoId": "aircAruvnKk",
+    "title": "But what is a neural network? | Deep learning chapter 1",
+    "channelName": "3Blue1Brown",
+    "category": "Maths",
+    "tags": [
+      "Math",
+      "Neural Networks",
+      "Graph"
+    ],
+    "note": "This video helps establish understanding for basic Neural networks.. what they are? and how they work.",
+    "duration": "",
+    "publishedDate": ""
+  },
+  "videos": [
+    {
+      "videoId": "V_xro1bcAuA",
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "channelName": "freeCodeCamp.org",
+      "category": "Tutorial",
+      "tags": [
+        "Pytorch",
+        "AI",
+        "ML",
+        "Library"
+      ],
+      "note": "Full course on ML libraries and how they work..",
+      "duration": "25:37:36",
+      "publishedDate": "01-01-2022"
+    },
+    {
+      "videoId": "aircAruvnKk",
+      "title": "But what is a neural network? | Deep learning chapter 1",
+      "channelName": "3Blue1Brown",
+      "category": "Maths",
+      "tags": [
+        "Math",
+        "Neural Networks",
+        "Graph"
+      ],
+      "note": "This video helps establish understanding for basic Neural networks.. what they are? and how they work.",
+      "duration": "",
+      "publishedDate": ""
+    },
+    {
+      "videoId": "04MpTEsSTHE",
+      "title": "Did Anthropic just kill Rust?",
+      "channelName": "Fireship",
+      "category": "News",
+      "tags": [
+        "Rattle",
+        "Programming",
+        "Coding"
+      ],
+      "note": "this video is news segment on Rattle new programming language for AI models to reduce errors by AI models in coding",
+      "duration": "5:19",
+      "publishedDate": "22-12-2026"
+    }
+  ]
+}
