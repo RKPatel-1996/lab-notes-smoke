@@ -1,0 +1,8 @@
+const e=`@book{lamport1994,
+  author    = {Lamport, Leslie},
+  title     = {LaTeX: A Document Preparation System},
+  publisher = {Addison-Wesley},
+  year      = {1994},
+  edition   = {2nd}
+}
+`;export{e as default};
